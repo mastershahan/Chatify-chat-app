@@ -47,7 +47,7 @@ ARCJET_ENV=development
 
 ## 🔧 Run the Backend
 
-```bash
+```bash 
 cd backend
 npm install
 npm run dev
